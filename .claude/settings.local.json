@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:vfl1848.unidy.de)",
+      "WebFetch(domain:demo.unidy.de)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install:*)",
+      "WebFetch(domain:www.vfl-bochum.de)",
+      "Bash(npm run build:*)",
+      "Bash(git --version:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
